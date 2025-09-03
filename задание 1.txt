@@ -1,0 +1,10 @@
+public class Main {
+    public static void main(String[] args) {
+        double rubles = 30002.7;      // стартовое значение в рублях
+        double rateUSD = 78.5;        // курс доллара в рублях
+
+        double dollars = rubles / rateUSD;  // конвертация в доллары
+
+        System.out.printf("У вас на счету %.2f рублей. В долларах это %.2f долларов. Так держать!%n", rubles, dollars);
+    }
+}
